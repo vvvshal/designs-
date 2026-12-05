@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ishu Digital – AI automation, chatbots, websites and growth</title>
+<meta name="description" content="Ishu Digital builds AI chatbots, automation, voice agents, websites, SEO and growth systems for businesses. Bold ideas, simple prices, built fast.">
+<meta name="theme-color" content="#FFD83D" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0B0D" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Ishu Digital – AI automation, chatbots, websites and growth">
+<meta property="og:description" content="Chatbots, automation, websites, SEO and ads. Bold ideas, simple prices, built fast.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+:root{--bg:#FFD83D;--ink:#111;--cd:#fff;--ln:#111;--sh:#111;--ks:#111;--bt:#111;--bti:#FFD83D;--alt:#111;--alti:#FFD83D;--tc:#111;--hole:#FFD83D;--pk:#FF5DA2;--sk:#8FE3FF;--lm:#B8F26B;--bl:#3A55E6;--bw:3px;--rad:20px;--font:'Bricolage Grotesque',system-ui,sans-serif;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B0B0D;--ink:#F5F1E6;--cd:#1A1A1E;--ln:#3A3A42;--sh:#2E2E36;--ks:#2E2E36;--bt:#FFD83D;--bti:#111;--alt:#17171B;--alti:#F5F1E6;--tc:#FF5DA2;--hole:#0B0B0D}}
+:root[data-theme="dark"]{--bg:#0B0B0D;--ink:#F5F1E6;--cd:#1A1A1E;--ln:#3A3A42;--sh:#2E2E36;--ks:#2E2E36;--bt:#FFD83D;--bti:#111;--alt:#17171B;--alti:#F5F1E6;--tc:#FF5DA2;--hole:#0B0B0D;color-scheme:dark}
+
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+section[id]{scroll-margin-top:110px}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.55 var(--font);margin:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em}
+h1{font-size:clamp(42px,6.6vw,92px);line-height:.95}
+h2{font-size:clamp(32px,5vw,56px);line-height:1}
+h3{font-size:25px;line-height:1.1}
+p{margin:0}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.bx{border:3px solid var(--ln);box-shadow:6px 6px 0 var(--sh);border-radius:var(--rad)}
+.k{color:var(--i);border-color:var(--i);box-shadow:6px 6px 0 var(--ks)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .k{border-color:var(--i)}}
+:root[data-theme="dark"] .k{border-color:var(--i)}
+.btn{display:inline-block;padding:13px 22px;font-weight:800;font-size:16px;line-height:1.2;border:3px solid var(--ln);border-radius:14px;background:var(--cd);color:var(--ink);box-shadow:4px 4px 0 var(--sh);text-decoration:none;cursor:pointer;font-family:inherit;transition:transform .18s ease}
+.btn:hover,.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sh)}
+.btn.dk{background:var(--bt);color:var(--bti)}
+.k .dk{background:var(--i);color:var(--y);border-color:var(--i)}
+.sec{padding:72px 0}
+.dark{background:var(--alt);color:var(--alti);border-block:3px solid var(--ln)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]) .dark{--sh:var(--y);--ks:var(--y);--ln:var(--y)}}
+:root[data-theme="light"] .dark{--sh:var(--y);--ks:var(--y);--ln:var(--y)}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;height:5px;background:var(--pk);transform:scaleX(0);transform-origin:left;z-index:21}
+.js .rv{opacity:1;translate:0 26px;transition:translate .6s}
+.js .rv.in{opacity:1;translate:0 0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.dark :focus-visible{outline-color:var(--alti)}
+img,svg{max-width:100%}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;translate:0 0}
+}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:19}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:3px solid var(--ln)}
+header .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;min-height:72px}
+.logo{display:flex;align-items:center;gap:9px;min-height:44px;padding:4px 0;background:none;border:0;color:inherit;font-family:inherit;font-size:24px;line-height:1;letter-spacing:-.04em;text-decoration:none;cursor:pointer;appearance:none;white-space:nowrap}
+.logo svg{flex:none;display:block}
+.logo b{font-weight:800}
+.logo span{font-weight:500}
+header nav{display:flex;align-items:center;justify-content:center;gap:28px}
+header nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:800;font-size:16px}
+header nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.header-actions{display:flex;align-items:center;justify-self:end;gap:12px;white-space:nowrap}
+#theme{padding:13px 17px;min-height:44px;min-width:44px}
+
+/* Marquee */
+.mq{background:var(--bt);color:var(--bti);font-weight:800;font-size:20px;padding:16px 0;white-space:nowrap;overflow:hidden}
+.mq-track{display:inline-flex;animation:mq 26s linear infinite}
+.mq-track span{display:inline-block}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* Sections */
+.lead{font-size:19px;max-width:56ch;margin:16px 0 34px}
+h2{margin:0 0 6px}
+
+/* Thread */
+#th{position:relative;max-width:720px;margin:20px auto 0}
+#tsv{position:absolute;inset:0;overflow:visible;filter:drop-shadow(0 0 5px var(--tc))}
+#pt{fill:none;stroke:var(--tc);stroke-width:3;stroke-linecap:round}
+.more{font-size:clamp(26px,4vw,40px);margin:40px 0 22px}
+.tg{position:absolute;width:196px;margin-left:-98px;padding-top:40px;transform-origin:50% 0;opacity:0;translate:0 -24px;transition:opacity .5s,translate .6s}
+.tg.on{opacity:1;translate:0 0;animation:sw 3.2s ease-in-out infinite alternate}
+.tg:nth-of-type(2n).on{animation-delay:-1.4s}
+.tg::before{content:"";position:absolute;left:50%;top:0;height:40px;width:2px;background:var(--tc)}
+.cd2{position:relative;background:var(--a);color:var(--i);border:3px solid var(--i);border-radius:16px;padding:24px 16px 16px;box-shadow:5px 5px 0 var(--ks)}
+.cd2::before{content:"";position:absolute;left:50%;top:7px;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--hole);border:2px solid var(--i)}
+.cd2 small{font-weight:800;opacity:.7}
+.cd2 h3{margin:2px 0 4px;font-size:21px;line-height:1.1}
+.cd2 p{margin:0 0 8px;font-size:14px;line-height:1.35}
+.cd2 b{font-size:14px;display:block}
+.cd2 b span{font-weight:500;font-size:12px}
+.cd2 b .pr{font-weight:800;font-size:15px}
+.cd2 a{display:block;margin-top:8px;font-weight:800;font-size:13px;text-decoration:underline}
+@keyframes sw{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){.tg{opacity:1;translate:0 0;animation:none}}
+
+/* Services grid */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;padding:6px}
+.svc-card{display:flex;flex-direction:column;gap:8px;padding:24px}
+.svc-card p{flex:1}
+.svc-price{margin-top:14px;font-weight:800}
+.svc-price .pr{font-size:20px;font-weight:800}
+.svc-price small{font-size:14px;font-weight:500;margin-left:6px}
+.svc-link{margin-top:10px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;font-weight:800;align-self:flex-start;min-height:44px;display:inline-flex;align-items:center}
+.svc-card{transition:transform .2s ease}
+.js .svc-card{transition:opacity .6s,translate .6s,transform .2s ease}
+.js .svc-card.in:hover{transform:translate(-4px,-4px) rotate(-1deg)}
+.svc-card:hover{box-shadow:10px 10px 0 var(--ks)}
+
+/* Pricing */
+.cur{display:inline-flex;border:3px solid var(--ln);border-radius:14px;overflow:hidden;margin:24px 0 34px}
+.cur button{min-height:44px;padding:10px 22px;border:0;border-radius:0;background:var(--cd);color:var(--ink);font:800 16px var(--font);cursor:pointer}
+.cur button+button{border-left:3px solid var(--ln)}
+.cur button[aria-pressed="true"]{background:var(--bt);color:var(--bti)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;padding:6px}
+.plan{position:relative;display:flex;flex-direction:column;gap:12px;padding:28px;background:var(--w)}
+.plan.f{background:var(--pk)}
+.plan .p{font-size:46px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.plan .p small{font-size:16px;font-weight:500}
+.plan ul{list-style:square;padding-left:22px;margin:0;flex:1}
+.plan li{padding:7px 0;font-size:16px;color:var(--i)}
+.plan .btn{align-self:flex-start;margin-top:6px}
+.pill{position:absolute;top:-16px;right:16px;background:var(--i);color:var(--y);padding:6px 14px;border-radius:99px;font-size:14px;font-weight:800;border:3px solid var(--y)}
+.note{font-size:14px;margin-top:30px;max-width:78ch}
+.dark > .w > .note{color:var(--alti)}
+
+/* Process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;padding:6px}
+.step{padding:26px;display:flex;flex-direction:column;gap:8px}
+.step:nth-child(1){background:var(--w)}
+.step:nth-child(2){background:var(--sk)}
+.step:nth-child(3){background:var(--pk)}
+.step:nth-child(4){background:var(--lm)}
+.num{width:46px;height:46px;border-radius:50%;background:var(--i);color:var(--y);border:2px solid var(--y);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:20px;margin-bottom:6px}
+.inc{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.inc span{border:3px solid var(--ln);border-radius:99px;padding:6px 16px;font-weight:700;background:var(--cd);min-height:44px;display:inline-flex;align-items:center}
+
+/* FAQ */
+.faq-wrap{max-width:860px}
+details.bx{background:var(--cd);padding:16px 20px;margin-bottom:18px;color:var(--ink)}
+summary{cursor:pointer;font-weight:800;font-size:19px;min-height:44px;display:flex;align-items:center;gap:12px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:26px;line-height:1;color:var(--pk)}
+details[open] summary::after{content:"–"}
+details.bx p{margin-top:10px;max-width:64ch}
+
+/* Contact */
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;align-items:start}
+.em{display:inline-flex;align-items:center;min-height:44px;font-size:22px;font-weight:800;text-decoration:underline;text-underline-offset:6px;margin-top:6px}
+.soc{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.form-card{background:var(--pk);padding:26px;display:grid;gap:8px;color:var(--i);color-scheme:light}
+.form-card label{color:var(--i);font-weight:800}
+.form-card input,.form-card select,.form-card textarea{width:100%;padding:13px;border:3px solid var(--i);border-radius:12px;background:var(--w);color:var(--i);font:500 16px var(--font)}
+.form-card input::placeholder,.form-card textarea::placeholder{color:#555;opacity:1}
+.form-card textarea{min-height:130px;resize:vertical}
+.form-card .btn{justify-self:start;margin-top:12px}
+
+/* Legal pages */
+.legal{max-width:760px;font-size:17px}
+.legal h1{margin-bottom:14px}
+.legal h2{margin:34px 0 8px;font-size:clamp(22px,3vw,30px)}
+.legal p{margin:0 0 12px}
+.legal a{text-decoration:underline;text-underline-offset:3px}
+
+/* Footer */
+footer{border-top:3px solid var(--ln);padding:48px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:16px}
+.fb{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding-bottom:36px;border-bottom:3px solid var(--ln)}
+.fb h2{margin:0;max-width:640px}
+.fb mark{background:var(--pk);color:var(--i);padding:0 10px;border-radius:12px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px;padding:36px 0}
+.fc{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+footer h4{margin:0 0 4px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.fc a{text-decoration:underline;text-underline-offset:3px}
+.fc p,.fc span{font-size:15px;opacity:.85}
+.fl{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:14px;padding-top:20px;border-top:3px solid var(--ln)}
+.footer-logo{font-size:22px}
+.footer-logo span{font-size:22px;font-weight:500;opacity:1}
+footer a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+
+/* Hero layout and graphic */
+.hero{position:relative}
+.hero-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:40px;align-items:center}
+.hero h1 mark{background:var(--pk);color:var(--i);padding:0 10px;border-radius:12px}
+.hero-copy p{font-size:20px;max-width:540px;margin-top:22px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+
+.hero-graphic{position:relative;height:460px;overflow:visible}
+.hc{position:absolute;padding:20px;font-weight:800;font-size:19px;line-height:1.25;transition:transform .25s ease}
+.hc strong{display:block;margin-bottom:12px;font-size:21px}
+.hc-ai{left:0;top:20px;width:250px;background:#3A55E6;color:var(--w);transform:rotate(-6deg);animation:bob 5s ease-in-out infinite;animation-delay:0s}
+.hc-web{right:10px;top:110px;width:260px;background:var(--pk);color:var(--i);transform:rotate(5deg);animation:bob 5s ease-in-out infinite;animation-delay:1s}
+.hc-seo{left:40px;bottom:0;width:260px;background:var(--w);color:var(--i);transform:rotate(-3deg);animation:bob 5s ease-in-out infinite;animation-delay:2s}
+.hc:hover{transform:rotate(0deg) scale(1.05);box-shadow:10px 10px 0 var(--ks)}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+
+.bub{padding:9px 12px;border:var(--bw) solid var(--i);border-radius:14px;font-size:15px;font-weight:500}
+.bub-w{background:var(--w);color:var(--i)}
+.bub-y{background:var(--y);color:var(--i);margin-left:30px}
+
+.browser{background:var(--w);border:var(--bw) solid var(--i);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.browser .bar{display:block;height:12px;border-radius:6px;background:var(--i)}
+.browser .bar.grey{background:#C9C9C9}
+.browser .bar.short{width:55%}
+
+.spark{display:block;width:100%;height:80px;margin-top:10px;overflow:visible}
+.spark polyline{fill:none;stroke:var(--i);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:300;stroke-dashoffset:0}
+
+.badge{position:absolute;top:-6px;right:0;width:130px;height:130px}
+.badge svg{width:100%;height:100%;animation:spin 12s linear infinite}
+.badge circle{fill:var(--bt)}
+.badge text{fill:var(--bti);font-family:var(--font);font-size:11px;font-weight:800;letter-spacing:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+@media(prefers-reduced-motion:reduce){
+  .hc{animation:none!important}
+  .badge svg{animation:none!important}
+}
+
+@media(max-width:820px){
+header nav{display:none}
+header .w{grid-template-columns:1fr auto;min-height:64px}
+.hero-grid{gap:28px}
+}
+@media(max-width:640px){
+.hero{overflow:hidden}
+.hero-graphic{height:400px}
+.hc{font-size:17px}
+.hc strong{font-size:19px}
+.hc-ai{width:190px;left:0;top:14px}
+.hc-web{width:190px;right:0;top:120px}
+.hc-seo{width:200px;left:6px;bottom:0}
+.badge{width:96px;height:96px;top:0;right:4px}
+.badge text{font-size:11px;letter-spacing:1px}
+}
+@media(max-width:420px){
+body{font-size:16px}
+.w{padding:0 16px}
+header .w{gap:6px}
+.header-actions{gap:6px}
+.logo{font-size:22px;gap:7px}
+.sec{padding:54px 0}
+h1{font-size:clamp(34px,10vw,44px)}
+.hero-copy p{font-size:18px}
+.btn{padding:13px 18px}
+.mq{font-size:16px}
+.svc-grid,.plans,.steps{gap:18px;padding:4px}
+.svc-card,.plan,.step{padding:20px}
+.plan .p{font-size:38px}
+.em{font-size:19px}
+.form-card{padding:20px}
+.cg{gap:28px}
+summary{font-size:17px}
+}
+@media(max-width:480px){
+header .w{gap:8px}
+.header-actions{gap:8px}
+.header-actions .btn{padding:11px 14px;font-size:15px}
+.logo{font-size:21px;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){
+*{animation:none!important;transition:none!important}
+html{scroll-behavior:auto}
+  .js .rv{opacity:1;translate:0 0}
+}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ishu-chat{position:fixed;right:22px;bottom:calc(22px + env(safe-area-inset-bottom,0px));z-index:60;width:380px;max-width:calc(100vw - 32px);max-height:72vh;display:flex;flex-direction:column;background:var(--cd);color:var(--ink);border:3px solid var(--ln);border-radius:20px;box-shadow:6px 6px 0 var(--sh);overflow:hidden;font:500 15px/1.5 var(--font)}
+.ishu-chat[hidden]{display:none}
+.ishu-chat-head{display:flex;align-items:center;gap:10px;padding:14px 16px;background:var(--bt);color:var(--bti);border-bottom:3px solid var(--ln)}
+.ishu-chat-mark{display:inline-flex;align-items:center;justify-content:center;color:var(--bti)}
+.ishu-chat-mark-dot{fill:var(--pk)}
+.ishu-chat-mark-rect{fill:currentColor}
+.ishu-chat-title{flex:1;font-size:16px;font-weight:800}
+.ishu-chat-close{background:none;border:0;color:var(--bti);font:800 24px/1 var(--font);padding:0 8px;border-radius:8px;cursor:pointer;min-width:44px;min-height:44px}
+.ishu-chat-close:hover{color:var(--pk)}
+.ishu-chat-list{flex:1;min-height:180px;overflow-y:auto;overscroll-behavior:contain;padding:16px;display:flex;flex-direction:column;gap:10px}
+.ishu-chat-row{display:flex}
+.ishu-chat-user{justify-content:flex-end}
+.ishu-chat-assistant{justify-content:flex-start}
+.ishu-chat-bubble{max-width:85%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.45;color:var(--i)}
+.ishu-chat-assistant .ishu-chat-bubble{background:var(--w);border:2px solid var(--i);border-bottom-left-radius:4px}
+.ishu-chat-user .ishu-chat-bubble{background:var(--pk);border:2px solid var(--i);border-bottom-right-radius:4px}
+.ishu-chat-error .ishu-chat-bubble{border-color:var(--pk)}
+.ishu-chat-suggestions{display:flex;flex-direction:column;gap:8px;margin-top:2px}
+.ishu-chat-suggestion{align-self:flex-start;background:var(--cd);border:3px solid var(--ln);color:var(--ink);border-radius:999px;padding:10px 14px;font:500 13px var(--font);text-align:left;cursor:pointer;min-height:44px}
+.ishu-chat-suggestion:hover{background:var(--bg)}
+.ishu-chat-retry{display:block;margin-top:8px;background:none;border:2px solid var(--pk);color:var(--i);border-radius:999px;padding:8px 14px;font:500 12px var(--font);cursor:pointer;min-height:44px}
+.ishu-chat-retry:hover{background:var(--y)}
+.ishu-chat-form{display:flex;gap:8px;padding:12px;background:var(--cd);border-top:3px solid var(--ln)}
+.ishu-chat-form input{flex:1;min-width:0;min-height:44px;padding:10px 12px;border-radius:12px;border:3px solid var(--ln);background:var(--cd);color:var(--ink);font:500 15px var(--font)}
+.ishu-chat-send{min-height:44px;border:3px solid var(--ln);border-radius:14px;background:var(--bt);color:var(--bti);font:800 14px var(--font);padding:10px 18px;cursor:pointer;box-shadow:4px 4px 0 var(--sh)}
+.ishu-chat-send:hover,.ishu-chat-send:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--sh)}
+.ishu-chat-send:disabled{opacity:.55;cursor:not-allowed}
+.ishu-chat-typing .ishu-chat-bubble{display:inline-flex;align-items:center;gap:5px}
+.ishu-chat-dot{width:8px;height:8px;border-radius:50%;background:var(--pk);animation:ishu-blink 1.2s infinite}
+.ishu-chat-dot:nth-child(2){animation-delay:.2s}
+.ishu-chat-dot:nth-child(3){animation-delay:.4s}
+@keyframes ishu-blink{0%,80%,100%{opacity:.25}40%{opacity:1}}
+@media(max-width:600px){
+.ishu-chat{left:0;right:0;bottom:0;width:auto;max-width:none;height:85vh;height:85dvh;max-height:calc(100vh - env(safe-area-inset-top,0px));max-height:calc(100dvh - env(safe-area-inset-top,0px));border-radius:20px 20px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom,0px)}
+.ishu-chat-list{min-height:120px}
+}
+@media(prefers-reduced-motion:reduce){.ishu-chat-dot{animation:none!important;opacity:.6}}
+.ishu-hint{position:fixed;z-index:25;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 24px);padding:10px 12px 10px 14px;background:var(--bt);color:var(--bti);border:3px solid var(--ln);border-radius:14px;box-shadow:4px 4px 0 var(--sh);font:500 13px/1.4 var(--font);animation:ishu-hint-in .25s ease-out}
+.ishu-hint::before{content:"";position:absolute;top:-7px;left:18px;width:12px;height:12px;background:var(--bt);border-left:3px solid var(--ln);border-top:3px solid var(--ln);transform:rotate(45deg)}
+.ishu-hint-text{max-width:220px}
+.ishu-hint-close{background:none;border:0;color:var(--bti);font:800 18px/1 var(--font);padding:4px 8px;border-radius:6px;cursor:pointer;min-width:44px;min-height:44px}
+.ishu-hint-close:hover{color:var(--pk)}
+@keyframes ishu-hint-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.ishu-hint{animation:none!important}}
+
+html[data-pal="0"][data-theme="light"]{--y:#F7D44C;--i:#1F1F24;--w:#FFFBEF;--pk:#F76BA6;--sk:#7FD6F2;--lm:#AEE95E;--bg:#F7D44C;--ink:#1F1F24;--cd:#FFFBEF;--ln:#1F1F24;--sh:#1F1F24;--ks:#1F1F24;--bt:#1F1F24;--bti:#F7D44C;--alt:#1F1F24;--alti:#F7D44C;--tc:#1F1F24;--hole:#F7D44C}
+html[data-pal="0"][data-theme="dark"]{--y:#F7D44C;--i:#1F1F24;--w:#FFFBEF;--pk:#F76BA6;--sk:#7FD6F2;--lm:#AEE95E;--bg:#121216;--ink:#F0EBDD;--cd:#1F1F26;--ln:#45454F;--sh:#363640;--ks:#363640;--bt:#F7D44C;--bti:#1F1F24;--alt:#1A1A20;--alti:#F0EBDD;--tc:#F76BA6;--hole:#121216}
+html[data-pal="1"][data-theme="light"]{--y:#FF7F5C;--i:#2A2320;--w:#FFFBF3;--pk:#F7A8B8;--sk:#9AD1D4;--lm:#C9DE8F;--bg:#FAF1E2;--ink:#2A2320;--cd:#FFFBF3;--ln:#2A2320;--sh:#2A2320;--ks:#2A2320;--bt:#2A2320;--bti:#FF7F5C;--alt:#2A2320;--alti:#FF7F5C;--tc:#2A2320;--hole:#FAF1E2}
+html[data-pal="1"][data-theme="dark"]{--y:#FF7F5C;--i:#2A2320;--w:#FFFBF3;--pk:#F7A8B8;--sk:#9AD1D4;--lm:#C9DE8F;--bg:#181311;--ink:#F4EADF;--cd:#251E1B;--ln:#4A3F3A;--sh:#3A312D;--ks:#3A312D;--bt:#FF7F5C;--bti:#2A2320;--alt:#1F1815;--alti:#F4EADF;--tc:#F7A8B8;--hole:#181311}
+html[data-pal="2"][data-theme="light"]{--y:#FFC247;--i:#101C3A;--w:#F7FBFF;--pk:#FF8FB1;--sk:#8EE3EF;--lm:#B5F08A;--bg:#CFE4FF;--ink:#101C3A;--cd:#F7FBFF;--ln:#101C3A;--sh:#101C3A;--ks:#101C3A;--bt:#101C3A;--bti:#FFC247;--alt:#101C3A;--alti:#FFC247;--tc:#101C3A;--hole:#CFE4FF}
+html[data-pal="2"][data-theme="dark"]{--y:#FFC247;--i:#101C3A;--w:#F7FBFF;--pk:#FF8FB1;--sk:#8EE3EF;--lm:#B5F08A;--bg:#0E1626;--ink:#E8F0FF;--cd:#17223A;--ln:#36476B;--sh:#25324F;--ks:#25324F;--bt:#FFC247;--bti:#101C3A;--alt:#121C30;--alti:#E8F0FF;--tc:#FF8FB1;--hole:#0E1626}
+html[data-pal="3"][data-theme="light"]{--y:#FFD166;--i:#12302A;--w:#F6FFF9;--pk:#FF9EBB;--sk:#8FD8F5;--lm:#A8E86B;--bg:#CDEFD9;--ink:#12302A;--cd:#F6FFF9;--ln:#12302A;--sh:#12302A;--ks:#12302A;--bt:#12302A;--bti:#FFD166;--alt:#12302A;--alti:#FFD166;--tc:#12302A;--hole:#CDEFD9}
+html[data-pal="3"][data-theme="dark"]{--y:#FFD166;--i:#12302A;--w:#F6FFF9;--pk:#FF9EBB;--sk:#8FD8F5;--lm:#A8E86B;--bg:#0F1A17;--ink:#E6F5EC;--cd:#182621;--ln:#3A5A4F;--sh:#284037;--ks:#284037;--bt:#FFD166;--bti:#12302A;--alt:#13211D;--alti:#E6F5EC;--tc:#FF9EBB;--hole:#0F1A17}
+html[data-pal="4"][data-theme="light"]{--y:#FFD84A;--i:#241B3F;--w:#FBF9FF;--pk:#FF8FD0;--sk:#8FD3FF;--lm:#B6F08D;--bg:#E3D9FF;--ink:#241B3F;--cd:#FBF9FF;--ln:#241B3F;--sh:#241B3F;--ks:#241B3F;--bt:#241B3F;--bti:#FFD84A;--alt:#241B3F;--alti:#FFD84A;--tc:#241B3F;--hole:#E3D9FF}
+html[data-pal="4"][data-theme="dark"]{--y:#FFD84A;--i:#241B3F;--w:#FBF9FF;--pk:#FF8FD0;--sk:#8FD3FF;--lm:#B6F08D;--bg:#15111F;--ink:#EEE8FF;--cd:#1F1A2E;--ln:#453B66;--sh:#302849;--ks:#302849;--bt:#FFD84A;--bti:#241B3F;--alt:#1A1527;--alti:#EEE8FF;--tc:#FF8FD0;--hole:#15111F}
+html[data-pal="5"][data-theme="light"]{--y:#FF6B4A;--i:#34201C;--w:#FFF8F3;--pk:#FF9FC0;--sk:#9ADBE8;--lm:#BDE57E;--bg:#FFD9C2;--ink:#34201C;--cd:#FFF8F3;--ln:#34201C;--sh:#34201C;--ks:#34201C;--bt:#34201C;--bti:#FF6B4A;--alt:#34201C;--alti:#FF6B4A;--tc:#34201C;--hole:#FFD9C2}
+html[data-pal="5"][data-theme="dark"]{--y:#FF6B4A;--i:#34201C;--w:#FFF8F3;--pk:#FF9FC0;--sk:#9ADBE8;--lm:#BDE57E;--bg:#1B1210;--ink:#FBEBE3;--cd:#291D1A;--ln:#54403A;--sh:#3E2D28;--ks:#3E2D28;--bt:#FF6B4A;--bti:#34201C;--alt:#211714;--alti:#FBEBE3;--tc:#FF9FC0;--hole:#1B1210}
+body{padding-bottom:84px}
+#pal{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;display:flex;gap:6px;padding:8px;background:var(--w);border:3px solid var(--i);border-radius:16px;box-shadow:4px 4px 0 var(--i);max-width:calc(100vw - 20px);overflow-x:auto}
+#pal button{flex:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:6px 12px;border:2px solid var(--i);border-radius:12px;background:var(--w);color:var(--i);font:800 14px var(--font);cursor:pointer;white-space:nowrap}
+#pal button[aria-pressed=true]{background:var(--y)}
+#pal i{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--i)}
+</style>
+<script>(function(){var d=document.documentElement;if(!d.dataset.theme)d.dataset.theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.pal='0';})();</script>
+</head>
+<body>
+<div id="bar"></div>
+<header><div class="w">
+<button class="logo" type="button" aria-label="Open chat with Ishu Digital Assistant" aria-expanded="false" aria-controls="ishu-chat"><svg width="16" height="32" viewBox="0 0 16 34" aria-hidden="true"><circle cx="8" cy="5" r="4.4" style="fill:var(--pk)" stroke="currentColor" stroke-width="1.5"/><rect x="4.5" y="13" width="7" height="20" rx="3.5" fill="currentColor"/></svg><span><b>ishu</b>digital</span></button>
+<nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#faq">FAQ</a></nav>
+<div class="header-actions"><button class="btn" id="theme" type="button" aria-label="Switch to dark mode">☾</button><a class="btn" href="#contact">Get a quote</a></div>
+</div></header>
+
+<main id="top">
+<section class="hero sec"><div class="w hero-grid">
+<div class="hero-copy">
+<h1>We put <mark>AI</mark> to work in your business.</h1>
+<p>Chatbots, automation, websites, SEO and ads. Bold ideas, simple prices, built fast.</p>
+<div class="cta"><a class="btn dk" href="#contact">Book a free call</a><a class="btn" href="#services">See services</a></div>
+</div>
+<div class="hero-graphic" aria-hidden="true">
+<div class="hc bx k hc-ai"><strong>AI chatbot</strong><div class="bub bub-w">Hi! How can I help?</div><div class="bub bub-y">Prices please</div></div>
+<div class="hc bx k hc-web"><strong>Website</strong><div class="browser"><span class="bar"></span><span class="bar grey"></span><span class="bar grey short"></span></div></div>
+<div class="hc bx k hc-seo"><strong>SEO going up</strong><svg class="spark" viewBox="0 0 220 80" aria-hidden="true" focusable="false"><polyline points="0,66 40,52 80,58 120,32 160,36 220,8"/></svg></div>
+<div class="badge"><svg viewBox="0 0 130 130" aria-hidden="true" focusable="false"><defs><path id="badge-path" d="M65,65 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs><circle cx="65" cy="65" r="63"/><text><textPath href="#badge-path" startOffset="0">AI AGENCY • FREE CALL • </textPath></text></svg></div>
+</div>
+</div></section>
+<div class="mq" aria-hidden="true"><div class="mq-track"><span>CHATBOTS ★ AUTOMATION ★ VOICE AGENTS ★ WEBSITES ★ SEO ★ LEADS ★ CONTENT ★ SOCIAL ★ ADS ★ AI TOOLS ★ TRAINING ★ </span><span>CHATBOTS ★ AUTOMATION ★ VOICE AGENTS ★ WEBSITES ★ SEO ★ LEADS ★ CONTENT ★ SOCIAL ★ ADS ★ AI TOOLS ★ TRAINING ★ </span></div></div>
+
+<section id="services" class="sec"><div class="w">
+  <h2>11 services. One team.</h2>
+  <p class="lead">Pick one, or mix them. Prices are starting points.</p>
+  <div id="th">
+    <svg id="tsv" aria-hidden="true" focusable="false"><path id="pt"></path></svg>
+  </div>
+  <h3 class="more">And six more.</h3>
+  <div id="svcgrid" class="svc-grid"></div>
+</div></section>
+
+<section id="pricing" class="dark sec"><div class="w">
+<h2>Simple monthly plans.</h2>
+<div class="cur" role="group" aria-label="Currency"><button id="bu" aria-pressed="true">USD $</button><button id="bi" aria-pressed="false">INR ₹</button></div>
+<div class="plans">
+<article class="bx k plan tilt"><h3>Starter</h3><div class="p"><span class="pr" data-u="750" data-i="9999"></span><small> /month</small></div><p>For small businesses starting with AI.</p><ul><li>AI chatbot on your website</li><li>One workflow automation</li><li>Local SEO basics</li><li>Monthly report</li></ul><a class="btn dk" href="#contact" data-s="Starter plan">Choose Starter</a></article>
+<article class="bx k plan tilt f"><span class="pill">Most chosen</span><h3>Growth</h3><div class="p"><span class="pr" data-u="1800" data-i="19999"></span><small> /month</small></div><p>Our most chosen plan for growing companies.</p><ul><li>Everything in Starter</li><li>Website build or redesign</li><li>SEO with 4 articles a month</li><li>Lead generation automation</li><li>Priority support</li></ul><a class="btn dk" href="#contact" data-s="Growth plan">Choose Growth</a></article>
+<article class="bx k plan tilt"><h3>Scale</h3><div class="p"><span class="pr" data-u="4000" data-i="39999"></span><small> /month</small></div><p>For teams that want AI across the business.</p><ul><li>Everything in Growth</li><li>AI voice agent</li><li>Paid ads management</li><li>Custom AI tools</li><li>Dedicated project manager</li></ul><a class="btn dk" href="#contact" data-s="Scale plan">Choose Scale</a></article>
+</div>
+<p class="note">Prices are starting points. Your final quote depends on scope. Ad spend, software subscriptions and API costs are billed at cost. Indian prices are for clients in India and GST is extra. Projects start with 50% upfront and 50% on delivery.</p>
+</div></section>
+
+<section id="process" class="sec"><div class="w">
+<h2>How we work.</h2>
+<p class="lead">A simple process with no surprises.</p>
+<div class="steps">
+<article class="bx k rv step tilt"><span class="num">1</span><h3>Discover</h3><p>A free call to learn your goals.</p></article>
+<article class="bx k rv step tilt"><span class="num">2</span><h3>Plan</h3><p>You get a fixed quote and a timeline.</p></article>
+<article class="bx k rv step tilt"><span class="num">3</span><h3>Build</h3><p>We build and show progress often.</p></article>
+<article class="bx k rv step tilt"><span class="num">4</span><h3>Launch</h3><p>We go live, train you, and stay close.</p></article>
+</div>
+<div class="inc"><span>Fixed quotes</span><span>You own what we build</span><span>Plain-English reports</span><span>Human support</span></div>
+</div></section>
+
+<section id="faq" class="sec"><div class="w faq-wrap">
+<h2>Questions? Answers.</h2>
+<p class="lead">Can’t find yours? Send it through the form below.</p>
+<details class="bx"><summary>How long does a project take?</summary><p>A chatbot or simple automation usually takes 1 to 2 weeks. A full website takes 3 to 5 weeks. We confirm the timeline before you pay.</p></details>
+<details class="bx"><summary>Will the chatbot replace my team?</summary><p>No. It handles repeat questions and collects lead details, then hands over to a person when a customer needs one.</p></details>
+<details class="bx"><summary>Do I own what you build?</summary><p>Yes. Websites, content and workflows are yours once the final payment is made.</p></details>
+<details class="bx"><summary>Which tools do you use?</summary><p>We choose tools to suit your stack, including n8n, Make, Zapier, WordPress, Webflow, Shopify and leading AI models.</p></details>
+<details class="bx"><summary>Can I buy just one service?</summary><p>Yes. Every service can be bought on its own, and plans simply bundle them at a better rate.</p></details>
+<details class="bx"><summary>How does payment work?</summary><p>Projects are 50% upfront and 50% on delivery. Monthly plans are billed in advance. We accept bank transfer, UPI and cards.</p></details>
+<details class="bx"><summary>Do you offer support after launch?</summary><p>Yes. Every project includes a support window, and monthly plans include ongoing support and improvements.</p></details>
+<details class="bx"><summary>Is my business data safe?</summary><p>We only use the access we need, keep credentials in secure tools and can sign an NDA before we start.</p></details>
+</div></section>
+
+<section id="contact" class="dark sec"><div class="w cg">
+<div><h2>Let’s talk about your business.</h2><p class="lead">Tell us what you want to fix or grow. We reply within one working day.</p><a class="em" data-email href="#"></a><div class="soc"><a class="btn" data-l="discord" href="#">Discord</a><a class="btn" data-l="instagram" href="#">Instagram</a><a class="btn" data-l="x" href="#">X</a><a class="btn" data-wa href="#" hidden>WhatsApp</a></div></div>
+<form id="f" class="bx k form-card">
+<label for="fname">Name</label><input id="fname" name="name" required autocomplete="name">
+<label for="femail">Email</label><input id="femail" name="email" type="email" required autocomplete="email">
+<label for="sel">Service</label><select name="service" id="sel"></select>
+<label for="fmessage">Message</label><textarea id="fmessage" name="message" required></textarea>
+<button class="btn dk" type="submit">Send by email</button>
+<p class="note" id="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="w">
+  <div class="fb">
+    <h2>Let’s put <mark>AI</mark> to work for you.</h2>
+    <a class="btn dk" href="#contact">Book a free call</a>
+  </div>
+  <div class="fg">
+    <div class="fc">
+      <a class="logo footer-logo" href="#top" aria-label="Ishu Digital home"><svg width="16" height="32" viewBox="0 0 16 34" aria-hidden="true"><circle cx="8" cy="5" r="4.4" style="fill:var(--pk)" stroke="currentColor" stroke-width="1.5"/><rect x="4.5" y="13" width="7" height="20" rx="3.5" fill="currentColor"/></svg><span><b>ishu</b>digital</span></a>
+      <p>Chatbots, automation, websites, SEO and ads. India and worldwide.</p>
+    </div>
+    <div class="fc">
+      <h4>Services</h4>
+      <a href="#services">AI chatbots</a>
+      <a href="#services">AI automation</a>
+      <a href="#services">AI voice agents</a>
+      <a href="#services">Websites</a>
+      <a href="#services">SEO</a>
+      <a href="#services">All 11 services</a>
+    </div>
+    <div class="fc">
+      <h4>Studio</h4>
+      <a href="#process">How we work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="fc">
+      <h4>Talk to us</h4>
+      <a class="em" data-email href="#">hello@ishudigital.com</a>
+      <p>We reply within one working day.</p>
+      <a data-l="discord" href="#">Discord</a>
+      <a data-l="instagram" href="#">Instagram</a>
+      <a data-l="x" href="#">X</a>
+      <a data-wa href="#" hidden>WhatsApp</a>
+    </div>
+    <div class="fc">
+      <h4>Small print</h4>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </div>
+  <div class="fl">
+    <span>© 2026 Ishu Digital. All rights reserved.</span>
+    <a href="#top">↑ Back to top</a>
+  </div>
+</div></footer>
+
+<script>
+const __m={};
+__m['config']=(()=>{
+const EMAIL = 'hello@ishudigital.com';
+const LINKS = { discord: '#', instagram: '#', x: '#' };
+const API_URL = '/api/chat';
+const WHATSAPP = '';
+
+return {EMAIL,LINKS,API_URL,WHATSAPP};
+})();
+__m['data/services']=(()=>{
+const SERVICES = [
+  {
+    name: 'AI chatbots',
+    desc: 'Answers visitors all day and books calls.',
+    description: 'A website assistant that answers questions, qualifies leads and books calls, day and night.',
+    features: ['Trained on your own content', 'Website, WhatsApp and Instagram', 'Hands over to your team when needed'],
+    usd: 199,
+    inr: 2999,
+    unit: 'one-time setup'
+  },
+  {
+    name: 'AI automation',
+    desc: 'Connects your tools and removes manual work.',
+    description: 'Remove repetitive work from leads, invoices, follow-ups and reporting.',
+    features: ['Workflows in n8n, Make and Zapier', 'CRM, email and spreadsheet sync', 'Alerts and error handling'],
+    usd: 799,
+    inr: 15000,
+    unit: 'per project'
+  },
+  {
+    name: 'AI voice agents',
+    desc: 'Phone agents that answer and qualify calls.',
+    description: 'Never miss a call. Agents that answer, qualify and book appointments by phone.',
+    features: ['Inbound and outbound calling', 'Calendar booking', 'Call summaries sent to your CRM'],
+    usd: 1200,
+    inr: 39999,
+    unit: 'one-time setup'
+  },
+  {
+    name: 'Website development',
+    desc: 'Fast, mobile-friendly sites that convert.',
+    description: 'Fast, modern websites designed to turn visitors into customers.',
+    features: ['Business sites and landing pages', 'E-commerce stores', 'Mobile-first and SEO-ready'],
+    usd: 999,
+    inr: 4999,
+    unit: 'per project'
+  },
+  {
+    name: 'SEO',
+    desc: 'Rank higher on Google, steadily.',
+    description: 'Rank for the searches your buyers actually make.',
+    features: ['Technical and on-page SEO', 'Local SEO and Google Business', 'Monthly ranking reports'],
+    usd: 600,
+    inr: 2999,
+    unit: 'per month'
+  },
+  {
+    name: 'Lead generation',
+    desc: 'A steady flow of qualified leads.',
+    description: 'A steady pipeline from outbound and inbound systems.',
+    features: ['Cold email and LinkedIn outreach', 'Lead research and enrichment', 'Booked-call tracking'],
+    usd: 900,
+    inr: 24999,
+    unit: 'per month'
+  },
+  {
+    name: 'Content creation',
+    desc: 'Posts, articles and videos in your voice.',
+    description: 'Blogs, ad copy and short videos, produced with AI and polished by editors.',
+    features: ['Blog and website copy', 'Short-form video', 'Brand voice guide'],
+    usd: 500,
+    inr: 12999,
+    unit: 'per month'
+  },
+  {
+    name: 'Social media',
+    desc: 'We plan, post and grow your audience.',
+    description: 'Consistent posting that looks good and sounds like you.',
+    features: ['Designed posts and reels', 'Scheduling and publishing', 'Monthly performance review'],
+    usd: 450,
+    inr: 9999,
+    unit: 'per month'
+  },
+  {
+    name: 'Paid ads',
+    desc: 'Ads that pay back. Ad spend extra.',
+    description: 'Google and Meta campaigns that are tested and tuned with AI.',
+    features: ['Campaign setup and tracking', 'Creative testing', 'Weekly optimisation'],
+    usd: 700,
+    inr: 17999,
+    unit: 'per month plus ad spend'
+  },
+  {
+    name: 'Custom AI tools',
+    desc: 'Tools built just for your business.',
+    description: 'Internal assistants, document processing and dashboards built for your team.',
+    features: ['Knowledge-base assistants', 'Document and data processing', 'Dashboards and integrations'],
+    usd: 2500,
+    inr: 74999,
+    unit: 'per project'
+  },
+  {
+    name: 'AI consulting and training',
+    desc: 'Find where AI fits and train your team.',
+    description: 'Find where AI pays off, then get your team using it with confidence.',
+    features: ['AI opportunity audit', 'Team workshops', 'Rollout roadmap'],
+    usd: 400,
+    inr: 9999,
+    unit: 'per audit'
+  }
+];
+
+return {SERVICES};
+})();
+__m['currency']=(()=>{
+let current = 'u';
+
+function setCurrency(currency) {
+  current = currency;
+  document.querySelectorAll('.pr').forEach((el) => {
+    const n = Number(el.dataset[currency]);
+    el.textContent = currency === 'u' ? '$' + n.toLocaleString('en-US') : '₹' + n.toLocaleString('en-IN');
+  });
+  const usd = document.getElementById('bu');
+  const inr = document.getElementById('bi');
+  if (usd) usd.setAttribute('aria-pressed', String(currency === 'u'));
+  if (inr) inr.setAttribute('aria-pressed', String(currency === 'i'));
+}
+
+function getCurrency() {
+  return current;
+}
+
+function initCurrency() {
+  let cur = 'u';
+  try {
+    if (/Calcutta|Kolkata/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)) cur = 'i';
+  } catch (e) {}
+  const usd = document.getElementById('bu');
+  const inr = document.getElementById('bi');
+  if (usd) usd.onclick = () => setCurrency('u');
+  if (inr) inr.onclick = () => setCurrency('i');
+  setCurrency(cur);
+}
+
+return {setCurrency,getCurrency,initCurrency};
+})();
+__m['services']=(()=>{
+const { SERVICES } = __m['data/services'];
+
+const BACKGROUNDS = ['var(--w)', 'var(--pk)', 'var(--sk)', 'var(--lm)'];
+const GRID_START = 5;
+
+function bindQuoteLinks(root) {
+  const scope = root || document;
+  scope.querySelectorAll('[data-s]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const sel = document.getElementById('sel');
+      if (sel) sel.value = link.dataset.s;
+    });
+  });
+}
+
+function initServices() {
+  const grid = document.getElementById('svcgrid');
+
+  if (grid) {
+    SERVICES.slice(GRID_START).forEach((service, i) => {
+      const card = document.createElement('article');
+      card.className = 'bx k rv svc-card tilt';
+      card.style.background = BACKGROUNDS[i % BACKGROUNDS.length];
+
+      const name = document.createElement('h3');
+      name.textContent = service.name;
+
+      const desc = document.createElement('p');
+      desc.textContent = service.desc;
+
+      const price = document.createElement('div');
+      price.className = 'svc-price';
+      price.append('From ');
+
+      const amount = document.createElement('span');
+      amount.className = 'pr';
+      amount.dataset.u = service.usd;
+      amount.dataset.i = service.inr;
+      price.append(amount);
+
+      const unit = document.createElement('small');
+      unit.textContent = service.unit;
+      price.append(unit);
+
+      const link = document.createElement('a');
+      link.className = 'svc-link';
+      link.href = '#contact';
+      link.dataset.s = service.name;
+      link.textContent = 'Get a quote →';
+
+      card.append(name, desc, price, link);
+      grid.append(card);
+    });
+  }
+
+  bindQuoteLinks(document);
+
+  document.dispatchEvent(new CustomEvent('ishu:services-rendered'));
+}
+
+return {bindQuoteLinks,initServices};
+})();
+__m['contact']=(()=>{
+const { EMAIL, LINKS, WHATSAPP } = __m['config'];
+const { SERVICES } = __m['data/services'];
+
+const PLANS = ['Starter plan', 'Growth plan', 'Scale plan'];
+
+function initContact() {
+  const sel = document.getElementById('sel');
+  if (sel) {
+    SERVICES.forEach((service) => sel.add(new Option(service.name, service.name)));
+    PLANS.forEach((plan) => sel.add(new Option(plan, plan)));
+    sel.add(new Option('Not sure yet', 'Not sure yet'));
+  }
+
+  document.querySelectorAll('[data-wa]').forEach((wa) => {
+    if (WHATSAPP) {
+      wa.hidden = false;
+      wa.href = 'https://wa.me/' + WHATSAPP.replace(/\D/g, '');
+      wa.target = '_blank';
+      wa.rel = 'noopener';
+    } else {
+      wa.remove();
+    }
+  });
+
+  document.querySelectorAll('[data-l]').forEach((link) => {
+    const url = LINKS[link.dataset.l];
+    link.href = url;
+    if (url && url !== '#') {
+      link.target = '_blank';
+      link.rel = 'noopener';
+    } else if (link.closest('footer')) {
+      link.hidden = true;
+    }
+  });
+
+  document.querySelectorAll('[data-email]').forEach((em) => {
+    em.textContent = EMAIL;
+    em.href = 'mailto:' + EMAIL;
+  });
+
+  const form = document.getElementById('f');
+  if (form) {
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      const d = new FormData(e.target);
+      const a = document.createElement('a');
+      a.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Enquiry: ' + d.get('service') + ' from ' + d.get('name')) + '&body=' + encodeURIComponent(d.get('message') + '\n\n' + d.get('name') + ' (' + d.get('email') + ')');
+      a.target = '_top';
+      a.click();
+      document.getElementById('msg').textContent = 'Your email app should open with the enquiry filled in. If it doesn’t, write to ' + EMAIL + '.';
+    };
+  }
+}
+
+return {initContact};
+})();
+__m['scroll-effects']=(()=>{
+function initScrollEffects() {
+  const bar = document.getElementById('bar');
+  let ticking = false;
+
+  function updateBar() {
+    ticking = false;
+    if (!bar) return;
+    const scrollable = document.documentElement.scrollHeight - innerHeight;
+    const ratio = scrollable > 0 ? Math.min(1, Math.max(0, scrollY / scrollable)) : 0;
+    bar.style.transform = 'scaleX(' + ratio + ')';
+  }
+
+  addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(updateBar);
+  }, { passive: true });
+
+  updateBar();
+
+  if (!('IntersectionObserver' in window)) {
+    const showAll = () => document.querySelectorAll('.rv').forEach((el) => el.classList.add('in'));
+    showAll();
+    document.addEventListener('ishu:services-rendered', showAll);
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12 });
+
+  function observeReveals(root) {
+    const scope = root || document;
+    scope.querySelectorAll('.rv').forEach((el) => {
+      if (!el.classList.contains('in')) observer.observe(el);
+    });
+  }
+
+  observeReveals();
+  document.addEventListener('ishu:services-rendered', () => observeReveals());
+}
+
+return {initScrollEffects};
+})();
+__m['chatbot']=(()=>{
+const { EMAIL, API_URL } = __m['config'];
+
+const GREETING = 'Hi! I’m the Ishu Digital assistant. Ask me about our services, pricing or how we work.';
+const SUGGESTIONS = ['What services do you offer?', 'How much does a website cost?', 'How do I get started?'];
+const STORAGE_KEY = 'ishu_chat_history';
+const ERROR_TEXT = `I can’t connect right now. You can email us at ${EMAIL} or use the contact form.`;
+const RATE_LIMIT_TEXT = 'You’re sending messages quickly. Please wait a minute and try again.';
+const MAX_HISTORY = 40;
+const MAX_SEND = 12;
+const MAX_CONTENT = 800;
+const REQUEST_TIMEOUT = 55000;
+
+let panel;
+let list;
+let input;
+let sendBtn;
+let suggestionsWrap;
+let typingRow;
+let logoBtn;
+let messages = [];
+let sending = false;
+let isOpen = false;
+
+function createMark() {
+  const ns = 'http://www.w3.org/2000/svg';
+  const svg = document.createElementNS(ns, 'svg');
+  svg.setAttribute('width', '12');
+  svg.setAttribute('height', '26');
+  svg.setAttribute('viewBox', '0 0 16 34');
+  svg.setAttribute('aria-hidden', 'true');
+  const dot = document.createElementNS(ns, 'circle');
+  dot.setAttribute('cx', '8');
+  dot.setAttribute('cy', '5');
+  dot.setAttribute('r', '4.4');
+  dot.setAttribute('class', 'ishu-chat-mark-dot');
+  const bar = document.createElementNS(ns, 'rect');
+  bar.setAttribute('x', '2.5');
+  bar.setAttribute('y', '13');
+  bar.setAttribute('width', '11');
+  bar.setAttribute('height', '20');
+  bar.setAttribute('rx', '2');
+  bar.setAttribute('class', 'ishu-chat-mark-rect');
+  svg.append(dot, bar);
+  return svg;
+}
+
+function loadHistory() {
+  try {
+    const raw = sessionStorage.getItem(STORAGE_KEY);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    return parsed
+      .filter((message) => message && (message.role === 'user' || message.role === 'assistant') && typeof message.content === 'string')
+      .map((message) => ({ role: message.role, content: message.content.slice(0, MAX_CONTENT) }))
+      .slice(-MAX_HISTORY);
+  } catch (error) {
+    return [];
+  }
+}
+
+function saveHistory() {
+  try {
+    sessionStorage.setItem(STORAGE_KEY, JSON.stringify(messages.slice(-MAX_HISTORY)));
+  } catch (error) {}
+}
+
+function scrollToBottom() {
+  list.scrollTop = list.scrollHeight;
+}
+
+function renderMessage(role, content, extraClass) {
+  const row = document.createElement('div');
+  row.className = 'ishu-chat-row ishu-chat-' + role + (extraClass ? ' ' + extraClass : '');
+  const bubble = document.createElement('div');
+  bubble.className = 'ishu-chat-bubble';
+  bubble.textContent = content;
+  row.append(bubble);
+  list.append(row);
+  scrollToBottom();
+  return row;
+}
+
+function renderGreeting() {
+  renderMessage('assistant', GREETING);
+}
+
+function hideSuggestions() {
+  if (suggestionsWrap && suggestionsWrap.parentNode) {
+    suggestionsWrap.parentNode.removeChild(suggestionsWrap);
+  }
+  suggestionsWrap = null;
+}
+
+function renderSuggestions() {
+  suggestionsWrap = document.createElement('div');
+  suggestionsWrap.className = 'ishu-chat-suggestions';
+  SUGGESTIONS.forEach((text) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'ishu-chat-suggestion';
+    button.textContent = text;
+    button.addEventListener('click', () => {
+      hideSuggestions();
+      sendMessage(text);
+    });
+    suggestionsWrap.append(button);
+  });
+  list.append(suggestionsWrap);
+  scrollToBottom();
+}
+
+function showTyping() {
+  hideTyping();
+  typingRow = document.createElement('div');
+  typingRow.className = 'ishu-chat-row ishu-chat-assistant ishu-chat-typing';
+  typingRow.setAttribute('role', 'status');
+  const bubble = document.createElement('div');
+  bubble.className = 'ishu-chat-bubble';
+  const label = document.createElement('span');
+  label.className = 'sr-only';
+  label.textContent = 'Assistant is typing';
+  bubble.append(label);
+  for (let i = 0; i < 3; i += 1) {
+    const dot = document.createElement('span');
+    dot.className = 'ishu-chat-dot';
+    dot.setAttribute('aria-hidden', 'true');
+    bubble.append(dot);
+  }
+  typingRow.append(bubble);
+  list.append(typingRow);
+  scrollToBottom();
+}
+
+function hideTyping() {
+  if (typingRow) {
+    typingRow.remove();
+    typingRow = null;
+  }
+}
+
+function setSending(value) {
+  sending = value;
+  sendBtn.disabled = value;
+  panel.setAttribute('aria-busy', String(value));
+}
+
+function debugEnabled() {
+  try {
+    return localStorage.getItem('ishu_debug') === '1';
+  } catch (error) {
+    return false;
+  }
+}
+
+function renderErrorMessage(error) {
+  const debug = error && error.debug && debugEnabled() ? `\n(debug: ${error.debug})` : '';
+  const row = renderMessage('assistant', ERROR_TEXT + debug, 'ishu-chat-error');
+  const bubble = row.querySelector('.ishu-chat-bubble');
+  if (!bubble) return;
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.className = 'ishu-chat-retry';
+  retry.textContent = 'Try again';
+  retry.addEventListener('click', () => {
+    if (sending) return;
+    row.remove();
+    requestReply();
+  });
+  bubble.append(retry);
+}
+
+async function requestReply() {
+  setSending(true);
+  showTyping();
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
+
+  try {
+    const response = await fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        messages: messages.slice(-MAX_SEND).map((message) => ({
+          role: message.role,
+          content: message.content.slice(0, MAX_CONTENT)
+        }))
+      }),
+      signal: controller.signal
+    });
+
+    if (response.status === 429) {
+      throw Object.assign(new Error('rate_limited'), { rateLimited: true });
+    }
+
+    if (!response.ok) {
+      let debug;
+      try {
+        const data = await response.json();
+        debug = `${response.status} ${data.error}${data.upstream ? '  ' + data.upstream : ''}`;
+        console.error('Chat request failed:', response.status, data.error, data.upstream);
+      } catch (error) {
+        debug = String(response.status);
+        console.error('Chat request failed:', response.status);
+      }
+      throw Object.assign(new Error('request_failed'), { debug });
+    }
+    const data = await response.json();
+    if (!data || typeof data.reply !== 'string' || !data.reply.trim()) throw new Error('bad_reply');
+
+    const reply = data.reply.trim();
+    messages.push({ role: 'assistant', content: reply });
+    saveHistory();
+    renderMessage('assistant', reply);
+  } catch (error) {
+    if (error && error.rateLimited) {
+      renderMessage('assistant', RATE_LIMIT_TEXT, 'ishu-chat-error');
+    } else {
+      renderErrorMessage(error);
+    }
+  } finally {
+    clearTimeout(timer);
+    hideTyping();
+    setSending(false);
+    input.focus();
+  }
+}
+
+async function sendMessage(text) {
+  const content = String(text || '').trim();
+  if (!content || sending) return;
+
+  hideSuggestions();
+  messages.push({ role: 'user', content: content.slice(0, MAX_CONTENT) });
+  saveHistory();
+  renderMessage('user', content);
+  input.value = '';
+  await requestReply();
+}
+
+function openChat() {
+  if (isOpen) return;
+  isOpen = true;
+  panel.hidden = false;
+  logoBtn.setAttribute('aria-expanded', 'true');
+  document.dispatchEvent(new CustomEvent('ishu:chat-open'));
+  input.focus();
+}
+
+function closeChat() {
+  if (!isOpen) return;
+  isOpen = false;
+  panel.hidden = true;
+  logoBtn.setAttribute('aria-expanded', 'false');
+  logoBtn.focus();
+  document.dispatchEvent(new CustomEvent('ishu:chat-close'));
+}
+
+function toggleChat() {
+  if (isOpen) {
+    closeChat();
+  } else {
+    openChat();
+  }
+}
+
+function buildPanel() {
+  panel = document.createElement('section');
+  panel.id = 'ishu-chat';
+  panel.className = 'ishu-chat';
+  panel.hidden = true;
+  panel.setAttribute('role', 'dialog');
+  panel.setAttribute('aria-label', 'Ishu Digital Assistant');
+  panel.setAttribute('aria-modal', 'false');
+
+  const head = document.createElement('div');
+  head.className = 'ishu-chat-head';
+
+  const mark = document.createElement('span');
+  mark.className = 'ishu-chat-mark';
+  mark.append(createMark());
+
+  const title = document.createElement('span');
+  title.className = 'ishu-chat-title';
+  title.textContent = 'Ishu Digital Assistant';
+
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'ishu-chat-close';
+  close.setAttribute('aria-label', 'Close chat');
+  close.textContent = '×';
+  close.addEventListener('click', closeChat);
+
+  head.append(mark, title, close);
+
+  list = document.createElement('div');
+  list.className = 'ishu-chat-list';
+  list.setAttribute('role', 'log');
+  list.setAttribute('aria-live', 'polite');
+  list.setAttribute('aria-relevant', 'additions');
+
+  const form = document.createElement('form');
+  form.className = 'ishu-chat-form';
+
+  const label = document.createElement('label');
+  label.className = 'sr-only';
+  label.htmlFor = 'ishu-chat-input';
+  label.textContent = 'Message';
+
+  input = document.createElement('input');
+  input.id = 'ishu-chat-input';
+  input.type = 'text';
+  input.maxLength = 500;
+  input.autocomplete = 'off';
+  input.placeholder = 'Ask about services or pricing';
+
+  sendBtn = document.createElement('button');
+  sendBtn.type = 'submit';
+  sendBtn.className = 'ishu-chat-send';
+  sendBtn.textContent = 'Send';
+  sendBtn.setAttribute('aria-label', 'Send message');
+
+  form.append(label, input, sendBtn);
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    sendMessage(input.value);
+  });
+
+  panel.append(head, list, form);
+  document.body.append(panel);
+}
+
+function initChatbot() {
+  if (panel) return;
+  logoBtn = document.querySelector('header .logo');
+  if (!logoBtn) return;
+
+  buildPanel();
+  messages = loadHistory();
+  renderGreeting();
+  if (messages.length) {
+    messages.forEach((message) => renderMessage(message.role, message.content));
+  } else {
+    renderSuggestions();
+  }
+
+  logoBtn.addEventListener('click', (event) => {
+    event.preventDefault();
+    toggleChat();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && isOpen) {
+      event.preventDefault();
+      closeChat();
+    }
+  });
+}
+
+return {initChatbot};
+})();
+__m['hint']=(()=>{
+const HINT_KEY = 'ishu_hint_seen';
+const SHOW_DELAY = 2000;
+const HIDE_DELAY = 8000;
+
+function hasSeenHint() {
+  try {
+    return localStorage.getItem(HINT_KEY) === '1';
+  } catch (error) {
+    return false;
+  }
+}
+
+function markHintSeen() {
+  try {
+    localStorage.setItem(HINT_KEY, '1');
+  } catch (error) {}
+}
+
+function initHint() {
+  const logo = document.querySelector('header .logo');
+  if (!logo || hasSeenHint()) return;
+
+  const header = logo.closest('header');
+  let hint = null;
+  let showTimer = null;
+  let hideTimer = null;
+  let removed = false;
+
+  function clearTimers() {
+    if (showTimer) {
+      clearTimeout(showTimer);
+      showTimer = null;
+    }
+    if (hideTimer) {
+      clearTimeout(hideTimer);
+      hideTimer = null;
+    }
+  }
+
+  function positionHint() {
+    if (!hint) return;
+    const logoRect = logo.getBoundingClientRect();
+    const anchorRect = header ? header.getBoundingClientRect() : logoRect;
+    const left = Math.max(12, Math.min(logoRect.left, window.innerWidth - hint.offsetWidth - 12));
+    hint.style.left = left + 'px';
+    hint.style.top = (anchorRect.bottom + 8) + 'px';
+  }
+
+  function hideHint() {
+    if (removed) return;
+    removed = true;
+    clearTimers();
+    window.removeEventListener('resize', positionHint);
+    window.removeEventListener('scroll', positionHint);
+    document.removeEventListener('ishu:chat-open', hideHint);
+    logo.removeEventListener('click', hideHint);
+    if (hint) hint.remove();
+    hint = null;
+  }
+
+  function showHint() {
+    showTimer = null;
+    if (removed || hint) return;
+    markHintSeen();
+
+    hint = document.createElement('div');
+    hint.className = 'ishu-hint';
+    hint.setAttribute('role', 'note');
+    hint.setAttribute('aria-label', 'Chat hint');
+
+    const text = document.createElement('span');
+    text.className = 'ishu-hint-text';
+    text.textContent = 'Tap our logo to chat with our AI assistant.';
+
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'ishu-hint-close';
+    close.setAttribute('aria-label', 'Dismiss chat hint');
+    close.textContent = '×';
+    close.addEventListener('click', hideHint);
+
+    hint.append(text, close);
+    document.body.append(hint);
+    positionHint();
+    hideTimer = setTimeout(hideHint, HIDE_DELAY);
+  }
+
+  document.addEventListener('ishu:chat-open', hideHint);
+  logo.addEventListener('click', hideHint);
+  window.addEventListener('resize', positionHint);
+  window.addEventListener('scroll', positionHint, { passive: true });
+
+  showTimer = setTimeout(showHint, SHOW_DELAY);
+}
+
+return {initHint};
+})();
+__m['theme']=(()=>{
+const STORAGE_KEY = 'theme';
+
+function getCurrentMode() {
+  const theme = document.documentElement.dataset.theme;
+  if (theme === 'dark' || theme === 'light') return theme;
+  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+}
+
+function updateButton(mode) {
+  const button = document.getElementById('theme');
+  if (!button) return;
+  const isDark = mode === 'dark';
+  button.textContent = isDark ? '☀' : '☾';
+  button.setAttribute('aria-label', `Switch to ${isDark ? 'light' : 'dark'} mode`);
+}
+
+function initTheme() {
+  const button = document.getElementById('theme');
+  if (!button) return;
+
+  updateButton(getCurrentMode());
+
+  button.addEventListener('click', () => {
+    const nextMode = getCurrentMode() === 'dark' ? 'light' : 'dark';
+    document.documentElement.dataset.theme = nextMode;
+    updateButton(nextMode);
+
+    try {
+      localStorage.setItem(STORAGE_KEY, nextMode);
+    } catch (error) {}
+  });
+}
+
+return {initTheme};
+})();
+__m['thread']=(()=>{
+const { SERVICES } = __m['data/services'];
+const { setCurrency, getCurrency } = __m['currency'];
+const { bindQuoteLinks } = __m['services'];
+
+const TAG_COUNT = 5;
+const GAP = 310;
+const COLORS = ['var(--w)', 'var(--pk)', 'var(--sk)', 'var(--lm)'];
+
+let box = null;
+let svg = null;
+let line = null;
+let pathLen = 0;
+let tags = [];
+let lastWidth = 0;
+let ticking = false;
+
+function reduceMotion() {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+
+function buildPath(W, H) {
+  let d = 'M ' + (W / 2) + ' 0';
+  let prevX = W / 2;
+  let prevY = 0;
+
+  for (let i = 0; i < TAG_COUNT; i += 1) {
+    const x = W * (i % 2 ? 0.68 : 0.32);
+    const y = 150 + GAP * i;
+    d += ' C ' + prevX + ' ' + (prevY + GAP * 0.55) + ' ' + x + ' ' + (y - GAP * 0.55) + ' ' + x + ' ' + y;
+    prevX = x;
+    prevY = y;
+  }
+
+  d += ' C ' + prevX + ' ' + (prevY + 155) + ' ' + (W / 2) + ' ' + (H - 155) + ' ' + (W / 2) + ' ' + H;
+  line.setAttribute('d', d);
+}
+
+function buildTags(W, H) {
+  box.querySelectorAll('.tg').forEach((el) => el.remove());
+
+  for (let i = 0; i < TAG_COUNT; i += 1) {
+    const service = SERVICES[i];
+    if (!service) break;
+
+    const x = W * (i % 2 ? 0.68 : 0.32);
+    const y = 150 + GAP * i;
+
+    const tag = document.createElement('div');
+    tag.className = 'tg';
+    tag.style.left = x + 'px';
+    tag.style.top = y + 'px';
+    tag.dataset.f = String(y / H);
+
+    const card = document.createElement('div');
+    card.className = 'cd2 tilt';
+    card.style.setProperty('--a', COLORS[i % COLORS.length]);
+
+    const num = document.createElement('small');
+    num.textContent = String(i + 1).padStart(2, '0');
+
+    const name = document.createElement('h3');
+    name.textContent = service.name;
+
+    const desc = document.createElement('p');
+    desc.textContent = service.desc;
+
+    const price = document.createElement('b');
+    const amount = document.createElement('span');
+    amount.className = 'pr';
+    amount.dataset.u = service.usd;
+    amount.dataset.i = service.inr;
+    const unit = document.createElement('span');
+    unit.textContent = service.unit;
+    price.append('From ', amount, ' ', unit);
+
+    const link = document.createElement('a');
+    link.className = 'svc-link';
+    link.href = '#contact';
+    link.dataset.s = service.name;
+    link.textContent = 'Get a quote →';
+
+    card.append(num, name, desc, price, link);
+    tag.append(card);
+    box.append(tag);
+  }
+
+  tags = Array.from(box.querySelectorAll('.tg'));
+  bindQuoteLinks(box);
+}
+
+function update() {
+  if (!box || !line || !pathLen) return;
+
+  const rect = box.getBoundingClientRect();
+  let p;
+
+  if (reduceMotion()) {
+    p = 1;
+  } else {
+    p = (window.innerHeight * 0.8 - rect.top) / box.offsetHeight;
+    p = Math.min(1, Math.max(0, p));
+  }
+
+  line.style.strokeDashoffset = String(pathLen * (1 - p));
+
+  tags.forEach((tag) => {
+    const f = Number(tag.dataset.f);
+    if (p >= f - 0.04) tag.classList.add('on');
+    else tag.classList.remove('on');
+  });
+}
+
+function rebuild() {
+  const W = box.getBoundingClientRect().width;
+  const H = GAP * TAG_COUNT + 140;
+
+  box.style.height = H + 'px';
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  svg.setAttribute('width', W);
+  svg.setAttribute('height', H);
+
+  buildPath(W, H);
+  buildTags(W, H);
+
+  pathLen = line.getTotalLength();
+  line.style.strokeDasharray = String(pathLen);
+  line.style.strokeDashoffset = String(pathLen);
+
+  setCurrency(getCurrency());
+  document.dispatchEvent(new CustomEvent('ishu:thread-built'));
+  update();
+}
+
+function onScroll() {
+  if (ticking) return;
+  ticking = true;
+  requestAnimationFrame(() => {
+    ticking = false;
+    update();
+  });
+}
+
+function onResize() {
+  const width = window.innerWidth;
+  if (width === lastWidth) return;
+  lastWidth = width;
+  rebuild();
+}
+
+function initThread() {
+  box = document.getElementById('th');
+  svg = document.getElementById('tsv');
+  line = document.getElementById('pt');
+  if (!box || !svg || !line) return;
+
+  lastWidth = window.innerWidth;
+  rebuild();
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onResize);
+}
+
+return {initThread};
+})();
+__m['tilt']=(()=>{
+const bound = new WeakSet();
+
+function pointFrom(event) {
+  if (event.touches && event.touches.length) return event.touches[0];
+  if (event.changedTouches && event.changedTouches.length) return event.changedTouches[0];
+  return event;
+}
+
+function bindTilt(el) {
+  if (bound.has(el)) return;
+  bound.add(el);
+
+  const move = (event) => {
+    const point = pointFrom(event);
+    const rect = el.getBoundingClientRect();
+    if (!rect.width || !rect.height) return;
+    const x = (point.clientX - rect.left) / rect.width - 0.5;
+    const y = (point.clientY - rect.top) / rect.height - 0.5;
+    el.style.transition = 'transform .12s ease-out';
+    el.style.transform = 'perspective(800px) rotateY(' + (x * 16) + 'deg) rotateX(' + (-y * 16) + 'deg) scale(1.04)';
+  };
+
+  const reset = () => {
+    el.style.transition = '';
+    el.style.transform = '';
+  };
+
+  el.addEventListener('pointermove', move, { passive: true });
+  el.addEventListener('touchmove', move, { passive: true });
+  el.addEventListener('pointerleave', reset);
+  el.addEventListener('touchend', reset);
+  el.addEventListener('touchcancel', reset);
+}
+
+function initTilt() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  document.querySelectorAll('.tilt').forEach(bindTilt);
+  document.addEventListener('ishu:thread-built', () => {
+    document.querySelectorAll('.tilt').forEach(bindTilt);
+  });
+}
+
+return {initTilt};
+})();
+__m['main']=(()=>{
+const { initServices } = __m['services'];
+const { initCurrency } = __m['currency'];
+const { initContact } = __m['contact'];
+const { initScrollEffects } = __m['scroll-effects'];
+const { initChatbot } = __m['chatbot'];
+const { initHint } = __m['hint'];
+const { initTheme } = __m['theme'];
+const { initThread } = __m['thread'];
+const { initTilt } = __m['tilt'];
+
+initTheme();
+initScrollEffects();
+initServices();
+initCurrency();
+initThread();
+initTilt();
+initContact();
+initChatbot();
+initHint();
+
+return {};
+})();
+const PAL=[["Sunny","#F7D44C","#F76BA6"],["Cream Coral","#FF7F5C","#F7A8B8"],["Ocean Blue","#FFC247","#FF8FB1"],["Mint Fresh","#FFD166","#FF9EBB"],["Lavender Pop","#FFD84A","#FF8FD0"],["Peach Sunset","#FF6B4A","#FF9FC0"]];(function(){var b=document.createElement('div');b.id='pal';b.setAttribute('role','group');b.setAttribute('aria-label','Colour palette');
+PAL.forEach(function(p,k){var x=document.createElement('button');x.type='button';x.setAttribute('aria-pressed',k===0?'true':'false');x.innerHTML='<i style="background:'+p[1]+'"></i><i style="background:'+p[2]+'"></i>'+(k+1)+' '+p[0];
+x.onclick=function(){document.documentElement.dataset.pal=String(k);b.querySelectorAll('button').forEach(function(y,j){y.setAttribute('aria-pressed',String(j===k))})};b.appendChild(x)});document.body.appendChild(b)})();</script>
+</body>
+</html>
